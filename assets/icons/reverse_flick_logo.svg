@@ -1,21 +1,28 @@
-<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="1024" height="1024" rx="100" fill="#F5F5F5"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(0.31499 -0.949095 -0.949095 -0.31499 742.534 733.803)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(0.31499 -0.949095 -0.949095 -0.31499 666.825 708.676)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(0.31499 -0.949095 -0.949095 -0.31499 591.115 683.549)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-1 0 0 1 600.233 395.965)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-1 0 0 1 600.233 475.735)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-1 0 0 1 600.233 555.505)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 414.073 255.762)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 488.35 284.852)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 562.627 313.942)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 339.498 300.508)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 413.775 329.598)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 488.052 358.688)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(1 0 0 -1 477.795 493.544)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(-0.364673 0.931136 0.931136 0.364673 344.866 230.417)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(1 0 0 -1 266 261.862)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(0.31499 -0.949095 -0.949095 -0.31499 742.263 809.001)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(0.31499 -0.949095 -0.949095 -0.31499 666.554 783.874)" fill="#121212"/>
-<circle cx="23.931" cy="23.931" r="23.931" transform="matrix(0.31499 -0.949095 -0.949095 -0.31499 590.844 758.747)" fill="#121212"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Outer Bezel Ring -->
+  <circle cx="256" cy="256" r="236" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="222" stroke="#FFFFFF" stroke-width="2" opacity="0.4"/>
+  <circle cx="256" cy="256" r="205" stroke="#FFFFFF" stroke-width="3" opacity="0.25"/>
+
+  <!-- 'T' Character with 3D Bevel Styling -->
+  <!-- Top Bar -->
+  <path d="M 142 160 L 268 160 L 258 200 L 152 200 Z" fill="#FFFFFF"/>
+  <!-- T Stem -->
+  <path d="M 190 200 L 228 200 L 202 280 L 164 280 Z" fill="#FFFFFF"/>
+
+  <!-- 'J' Musical Note Stem & Flag -->
+  <!-- Flag arching up and right -->
+  <path d="M 276 92 C 305 92 342 112 380 158 C 420 208 430 268 394 328 C 374 358 348 372 348 372 C 348 372 384 304 356 240 C 340 206 312 182 284 172 Z" fill="#FFFFFF"/>
+  <!-- J Stem -->
+  <path d="M 268 160 L 316 160 L 286 278 L 238 278 Z" fill="#FFFFFF"/>
+  <!-- J Lower Curve connecting to Speaker -->
+  <path d="M 238 278 C 262 278 284 266 294 246 C 304 224 306 195 306 168" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Circular Turntable / Speaker (Note Head) -->
+  <circle cx="196" cy="336" r="68" stroke="#FFFFFF" stroke-width="18"/>
+  <circle cx="196" cy="336" r="54" stroke="#FFFFFF" stroke-width="4" opacity="0.6"/>
+  <circle cx="196" cy="336" r="42" stroke="#FFFFFF" stroke-width="8" fill="#111111"/>
+
+  <!-- Center Illuminated Play Button Triangle -->
+  <polygon points="186,316 218,336 186,356" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
 </svg>
